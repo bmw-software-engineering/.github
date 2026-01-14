@@ -1,6 +1,6 @@
 # BMW Software Engineering
 
-Free software tools for enabling a more moden software engineering
+Free software tools for enabling a more modern software engineering
 process.
 
 * [TRLC](https://github.com/bmw-software-engineering/trlc) - our
